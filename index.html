@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="estilo index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+    <section>
+        <ul>
+            <li>
+                <label for="name">Nombre:</label>
+                <input type="text" id="nom" name="nomb" required/>
+            </li>
+            <li>
+                <label for="email">Email:</label>
+                <input type="email" id="Emai" name="Emai" required>
+            </li>
+            <li>
+                <label for="age">Edad:</label>
+                <input type="number" id="numb" name="numb" required>
+            </li>
+            <li>
+                <label for="options">Selecciona una opción:</label>
+                <select name="options" id="opcion">
+                    <option value="Opcion1" required>Opción 1</option>
+                    <option value="Opcion2" reqquired>Opción 2</option>
+                    <option value="Opcion3" required>Opción 3</option>
+                </select>
+            </li>
+
+            <!-- Pregunta con radio buttons -->
+            <li>
+                <p><strong>¿Tienes planes para comprar un carro en los próximos 5 años?</strong></p>
+                <label><input type="radio" name="plan_carro" value="si"> Sí</label><br>
+                <label><input type="radio" name="plan_carro" value="no"> No</label><br>
+                <label><input type="radio" name="plan_carro" value="no_lo_se"> No lo sé</label>
+            </li>
+
+            <li>
+                <label for="form">¿Cuál es tu marca favorita de autos?</label>
+                <select name="marca" id="marca">
+                    <option value="toyota">Toyota</option>
+                    <option value="chevrolet">Chevrolet</option>
+                    <option value="corvette">Corvette</option>
+                    <option value="otros">Otros</option>
+                </select>
+            </li>
+
+            <!-- Pregunta con checkboxes -->
+            <li>
+                <p><strong>¿Qué tipo de transporte usas?</strong></p>
+                <label><input type="checkbox" name="transporte[]" value="carro"> Carro</label><br>
+                <label><input type="checkbox" name="transporte[]" value="bote"> Bote</label><br>
+                <label><input type="checkbox" name="transporte[]" value="bicicleta"> Bicicleta</label><br>
+                <label><input type="checkbox" name="transporte[]" value="cicla"> Cicla</label><br>
+                <label><input type="checkbox" name="transporte[]" value="avion"> Avión</label><br>
+                <label><input type="checkbox" name="transporte[]" value="moto"> Moto</label>
+            </li>
+
+            <li>
+                <label for="comments">Comentarios:</label>
+                <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+            </li>
+            <li style="text-align: center; margin-top: 20px;">
+                <button type="submit">Enviar</button>
+            </li>
+        </ul>
+    </section>
+</form>
+</body>
+</html>
